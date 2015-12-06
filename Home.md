@@ -1,4 +1,4 @@
- #BLog desarrollado en laravel
+ #Blog desarrollado con el framework Laravel
 
 ##blog
 
