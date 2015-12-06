@@ -1,1 +1,1 @@
-Reaalizado por Fernando Herrera| faherrera2@utpl.edu.ec
+Desarrollado por Fernando Herrera| faherrera2@utpl.edu.ec
